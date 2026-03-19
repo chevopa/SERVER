@@ -1,0 +1,436 @@
+[17:22:35] [main/INFO]: Loading Minecraft 1.20.2 with Fabric Loader 0.18.2
+[17:22:36] [ForkJoinPool-1-worker-2/WARN]: The mod "dungeons_arise" contains invalid entries in its mod json:
+- Unsupported root entry "credits" at line 12 column 12
+[17:22:36] [ForkJoinPool-1-worker-1/WARN]: Mod spellbound_weapons_mr uses the version 4.0.5i which isn't compatible with Loader's extended semantic version format (Could not parse version number component '5i'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[17:22:36] [main/INFO]: Loading 117 mods:
+	- appleskin 2.5.1+mc1.20.2
+	- beavermod 1.1.0
+	- charmofundying 7.0.0+1.20.2
+	   \-- spectrelib 0.14.1+1.20.2
+	        |-- com_electronwill_night-config_core 3.6.5
+	        \-- com_electronwill_night-config_toml 3.6.5
+	- cloth-config 12.0.119
+	   \-- cloth-basic-math 0.6.1
+	- collective 7.26
+	- crab 1.0.2
+	- creativecore 2.11.2
+	   \-- net_minecraftforge_eventbus 6.0.3
+	- cristellib 1.2.0
+	   \-- blue_endless_jankson 1.2.3
+	- croptopia 3.0.1-1.20.2
+	- dungeons_arise 2.1.58
+	- emeraldequipment 2.0.1
+	- epherolib 1.2.0-1.20.2
+	- exlinecopperequipment 2.1.8
+	- fabric-api 0.91.2+1.20.2
+	   |-- fabric-api-base 0.4.33+fce67b32a0
+	   |-- fabric-api-lookup-api-v1 1.6.42+b1792f7da0
+	   |-- fabric-biome-api-v1 13.0.14+b1792f7da0
+	   |-- fabric-block-api-v1 1.0.12+73761d2ea0
+	   |-- fabric-block-view-api-v2 1.0.1+73761d2ea0
+	   |-- fabric-blockrenderlayer-v1 1.1.43+f4b7e424a0
+	   |-- fabric-client-tags-api-v1 1.1.4+86b12645a0
+	   |-- fabric-command-api-v1 1.2.37+f71b366fa0
+	   |-- fabric-command-api-v2 2.2.16+b1792f7da0
+	   |-- fabric-commands-v0 0.2.54+df3654b3a0
+	   |-- fabric-containers-v0 0.1.78+df3654b3a0
+	   |-- fabric-content-registries-v0 5.0.5+b1792f7da0
+	   |-- fabric-convention-tags-v1 1.5.8+b1792f7da0
+	   |-- fabric-crash-report-info-v1 0.2.20+f4b7e424a0
+	   |-- fabric-data-generation-api-v1 13.1.8+b1792f7da0
+	   |-- fabric-dimensions-v1 2.1.57+b1792f7da0
+	   |-- fabric-entity-events-v1 1.5.26+b1792f7da0
+	   |-- fabric-events-interaction-v0 0.6.10+b1792f7da0
+	   |-- fabric-events-lifecycle-v0 0.2.69+df3654b3a0
+	   |-- fabric-game-rule-api-v1 1.0.42+a44e16a6a0
+	   |-- fabric-item-api-v1 2.1.33+b1792f7da0
+	   |-- fabric-item-group-api-v1 4.0.15+e3d2bf3fa0
+	   |-- fabric-key-binding-api-v1 1.0.38+f4b7e424a0
+	   |-- fabric-keybindings-v0 0.2.36+df3654b3a0
+	   |-- fabric-lifecycle-events-v1 2.2.27+b1792f7da0
+	   |-- fabric-loot-api-v2 2.1.1+3ba460fba0
+	   |-- fabric-message-api-v1 6.0.2+e3d2bf3fa0
+	   |-- fabric-mining-level-api-v1 2.1.55+f4b7e424a0
+	   |-- fabric-model-loading-api-v1 1.0.6+b1792f7da0
+	   |-- fabric-models-v0 0.4.5+9386d8a7a0
+	   |-- fabric-networking-api-v1 3.1.2+95a8ac51a0
+	   |-- fabric-object-builder-api-v1 12.1.2+2ff98d3ba0
+	   |-- fabric-particles-v1 1.1.4+f4b7e424a0
+	   |-- fabric-recipe-api-v1 2.0.11+52b3ebe5a0
+	   |-- fabric-registry-sync-v0 4.0.9+b1792f7da0
+	   |-- fabric-renderer-api-v1 3.2.1+2034447ca0
+	   |-- fabric-renderer-indigo 1.5.1+2034447ca0
+	   |-- fabric-renderer-registries-v1 3.2.49+df3654b3a0
+	   |-- fabric-rendering-data-attachment-v1 0.3.39+73761d2ea0
+	   |-- fabric-rendering-fluids-v1 3.0.30+f4b7e424a0
+	   |-- fabric-rendering-v0 1.1.52+df3654b3a0
+	   |-- fabric-rendering-v1 3.0.11+b1792f7da0
+	   |-- fabric-resource-conditions-api-v1 2.3.11+239dafd8a0
+	   |-- fabric-resource-loader-v0 0.11.12+b1792f7da0
+	   |-- fabric-screen-api-v1 2.0.12+b1792f7da0
+	   |-- fabric-screen-handler-api-v1 1.3.44+b1792f7da0
+	   |-- fabric-sound-api-v1 1.0.14+f4b7e424a0
+	   |-- fabric-transfer-api-v1 3.3.12+4944b5a5a0
+	   \-- fabric-transitive-access-wideners-v1 5.0.3+fce67b32a0
+	- fabricloader 0.18.2
+	   \-- mixinextras 0.5.0
+	- friendsandfoes 2.0.6
+	- geckolib 4.2.4
+	   \-- com_eliotlash_mclib_mclib 20
+	- globalxp 1.10.4
+	- handcrafted 3.1.0
+	- ironchest 2.0.1
+	   \-- libgui 9.0.0+1.20.2
+	        |-- jankson 6.0.0+j1.2.3
+	        \-- libninepatch 1.2.0
+	- jade 12.3.0
+	- java 21
+	- jei 16.0.0.28
+	- journeymap 5.9.18
+	   \-- journeymap-api-fabric 1.20.2-1.9-fabric-SNAPSHOT
+	- lithium 0.12.0
+	- midnightlib 1.5.0
+	- minecraft 1.20.2
+	- mousewheelie 1.13.3+mc1.20.2
+	   |-- amecsapi 1.5.6+mc1.20.2
+	   |-- coat 1.0.0-beta.21+mc1.20.2
+	   |-- fabric-key-binding-api-v1 1.0.37+f4b7e424a0
+	   |-- fabric-screen-api-v1 2.0.10+0ba8e9cea0
+	   |-- tweed4_annotated 1.3.1+mc1.20.2
+	   |-- tweed4_base 1.7.1+mc1.20.2
+	   |-- tweed4_data 1.2.1+mc1.20.2
+	   |-- tweed4_data_hjson 1.1.1+mc1.20.2
+	   |-- tweed4_tailor_coat 1.1.3+mc1.20.2
+	   |-- tweed4_tailor_lang_json_descriptions 1.1.0+mc1.20.2
+	   \-- tweed4_tailor_screen 1.1.4+mc1.20.2
+	- packedup 1.0.30
+	- realisticbees 3.8
+	- regions_unexplored 0.5.3.2+1.20.2
+	   |-- completeconfig-base 2.5.2
+	   \-- completeconfig-gui-cloth 2.5.2
+	- resourcefullib 2.2.4
+	   |-- com_teamresourceful_bytecodecs 1.0.2
+	   \-- com_teamresourceful_yabn 1.0.3
+	- sound_physics_remastered 1.20.2-1.3.1
+	- spellbound_weapons_mr 4.0.5i
+	- starlight 1.1.3+fabric.5867eae
+	- structory 1.3.4
+	- structory_towers 1.0.6
+	- supermartijn642configlib 1.1.8+a
+	- supermartijn642corelib 1.1.16
+	- t_and_t 1.12
+	- terrablender 3.0.0.170
+	- terralith 2.4.11
+	- treeharvester 8.4
+	- trinkets 3.8.0
+	   |-- cardinal-components-base 5.3.0
+	   \-- cardinal-components-entity 5.3.0
+	- universal-graves 3.1.1+1.20.2
+	   |-- common-protection-api 1.0.0
+	   |-- fabric-permissions-api-v0 0.2-SNAPSHOT
+	   |-- placeholder-api 2.2.0+1.20.2
+	   |-- polymer-core 0.6.0+1.20.2
+	   |    |-- polymer-networking 0.6.0+1.20.2
+	   |    |    \-- polymer-common 0.6.0+1.20.2
+	   |    |         \-- packet_tweaker 0.5.0+1.20.2-rc1
+	   |    \-- polymer-registry-sync-manipulator 0.6.0+1.20.2
+	   |-- polymer-resource-pack 0.6.0+1.20.2
+	   |    \-- polymer-common 0.6.0+1.20.2
+	   |         \-- packet_tweaker 0.5.0+1.20.2-rc1
+	   |-- polymer-virtual-entity 0.6.0+1.20.2
+	   |    \-- polymer-common 0.6.0+1.20.2
+	   |         \-- packet_tweaker 0.5.0+1.20.2-rc1
+	   |-- predicate-api 0.3.0+1.20.2
+	   |-- server_translations_api 2.1.0+1.20.2-rc2
+	   |    \-- packet_tweaker 0.5.0+1.20.2-rc1
+	   \-- sgui 1.3.0+1.20.2
+	- veinmining 2.1.0+1.20.2
+	   \-- spectrelib 0.14.1+1.20.2
+	        |-- com_electronwill_night-config_core 3.6.5
+	        \-- com_electronwill_night-config_toml 3.6.5
+[17:22:36] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/workspaces/SERVER/servidor_minecraft/libraries/net/fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[17:22:37] [main/INFO]: Compatibility level set to JAVA_17
+[17:22:37] [main/INFO]: Loaded configuration file for Lithium: 125 options available, 0 override(s) found
+[17:22:37] [main/WARN]: Reference map 'supermartijn642configlib.mixins.refmap.json' for supermartijn642configlib.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:22:37] [main/WARN]: Error loading class: net/minecraft/class_1007 (java.lang.ClassNotFoundException: net/minecraft/class_1007)
+[17:22:37] [main/WARN]: @Mixin target net.minecraft.class_1007 was not found beavermod.mixins.json:BeaverTailMixin from mod beavermod
+[17:22:38] [main/WARN]: Error loading class: net/minecraft/class_636 (java.lang.ClassNotFoundException: net/minecraft/class_636)
+[17:22:38] [main/WARN]: @Mixin target net.minecraft.class_636 was not found crab.mixins.json:ClientPlayerInteractionManagerMixin from mod crab
+[17:22:38] [main/WARN]: Error loading class: net/minecraft/class_293 (java.lang.ClassNotFoundException: net/minecraft/class_293)
+[17:22:38] [main/WARN]: @Mixin target net.minecraft.class_293 was not found creativecore.fabric.mixins.json:VertexFormatMixin from mod creativecore
+[17:22:39] [main/WARN]: Error loading class: com/simibubi/create/content/kinetics/base/BlockBreakingKineticBlockEntity (java.lang.ClassNotFoundException: com/simibubi/create/content/kinetics/base/BlockBreakingKineticBlockEntity)
+[17:22:39] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[17:22:53] [main/INFO]: Loading Collective version 7.26.
+[17:22:53] [main/INFO]: [STDOUT]: All 4 have been set properly
+[17:22:53] [main/INFO]: [STDOUT]: Registered Mod Items for crab
+[17:22:53] [main/INFO]: Creating default config file: croptopia_v3.conf
+[17:22:55] [Thread-2/INFO]: [Friends&Foes] An update is available! You are using 2.0.6 version, but the latest version is 3.0.9.
+[17:22:58] [main/ERROR]: No data fixer registered for handcrafted
+[17:22:58] [main/INFO]: Initializing ServerSide Packet Registries
+[17:22:59] [main/INFO]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[17:22:59] [main/INFO]: Registered region minecraft:nether to index 0 for type NETHER
+[17:22:59] [main/INFO]: Registered region regions_unexplored:primary to index 1 for type OVERWORLD
+[17:22:59] [main/INFO]: Registered region regions_unexplored:secondary to index 2 for type OVERWORLD
+[17:22:59] [main/INFO]: Registered region regions_unexplored:nether to index 1 for type NETHER
+[17:23:00] [main/INFO]: Reloaded configs for mousewheelie (server/highest)
+[17:23:00] [main/INFO]: Environment: Environment[accountsHost=https://api.mojang.com, sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[17:23:03] [Worker-Main-1/ERROR]: Couldn't load tag emeraldequipment:pickaxes as it is missing following references: emeraldequipment:emerald_pick (from fabric)
+[17:23:05] [Worker-Main-1/ERROR]: Couldn't parse data file exlinecopperequipment:recipes/misc/copper_bucket from exlinecopperequipment:advancements/recipes/misc/copper_bucket.json
+com.google.gson.JsonParseException: com.google.gson.stream.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 6 column 6 path $.rewards.recipes[1]
+	at net.minecraft.class_3518.method_47993(class_3518.java:529) ~[server-intermediary.jar:?]
+	at net.minecraft.class_3518.method_15267(class_3518.java:534) ~[server-intermediary.jar:?]
+	at net.minecraft.class_3518.method_15276(class_3518.java:584) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4309.method_51148(class_4309.java:44) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4309.method_20731(class_4309.java:32) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4309.method_18789(class_4309.java:18) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18791(class_4080.java:11) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) ~[?:?]
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+Caused by: com.google.gson.stream.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 6 column 6 path $.rewards.recipes[1]
+	at com.google.gson.stream.JsonReader.syntaxError(JsonReader.java:1659) ~[gson-2.10.1.jar:?]
+	at com.google.gson.stream.JsonReader.checkLenient(JsonReader.java:1465) ~[gson-2.10.1.jar:?]
+	at com.google.gson.stream.JsonReader.doPeek(JsonReader.java:569) ~[gson-2.10.1.jar:?]
+	at com.google.gson.stream.JsonReader.hasNext(JsonReader.java:422) ~[gson-2.10.1.jar:?]
+	at com.google.gson.internal.bind.TypeAdapters$28.read(TypeAdapters.java:779) ~[gson-2.10.1.jar:?]
+	at com.google.gson.internal.bind.TypeAdapters$28.read(TypeAdapters.java:725) ~[gson-2.10.1.jar:?]
+	at com.google.gson.internal.bind.TypeAdapters$34$1.read(TypeAdapters.java:1007) ~[gson-2.10.1.jar:?]
+	at net.minecraft.class_3518.method_47993(class_3518.java:527) ~[server-intermediary.jar:?]
+	... 13 more
+[17:23:05] [main/ERROR]: Parsing error loading recipe exlinecopperequipment:copper_hammer_blast
+com.google.gson.JsonParseException: No key tag in MapLike[{"item":"warhammersmod:hammer_copper"}]; Empty ingredient not allowed here; Not a json array: {"item":"warhammersmod:hammer_copper"}; Input does not contain a key [fabric:type]: MapLike[{"item":"warhammersmod:hammer_copper"}]
+	at net.minecraft.class_156.method_47526(class_156.java:984) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:137) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:59) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:38) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:951) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:939) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:157) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-launch.jar:1.0.1]
+[17:23:05] [main/ERROR]: Parsing error loading recipe emeraldequipment:emerald_pick_smelt
+com.google.gson.JsonParseException: No key tag in MapLike[{"item":"emeraldequipment:emerald_pick"}]; Empty ingredient not allowed here; Not a json array: {"item":"emeraldequipment:emerald_pick"}; Input does not contain a key [fabric:type]: MapLike[{"item":"emeraldequipment:emerald_pick"}]
+	at net.minecraft.class_156.method_47526(class_156.java:984) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:137) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:59) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:38) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:951) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:939) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:157) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-launch.jar:1.0.1]
+[17:23:05] [main/ERROR]: Parsing error loading recipe exlinecopperequipment:copper_shears_recipe
+com.google.gson.JsonParseException: Crafting result must not be minecraft:air
+	at net.minecraft.class_156.method_47526(class_156.java:984) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:137) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:59) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:38) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:951) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:939) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:157) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-launch.jar:1.0.1]
+[17:23:05] [main/ERROR]: Parsing error loading recipe emeraldequipment:emerald_hammer_blast
+com.google.gson.JsonParseException: No key tag in MapLike[{"item":"warhammersmod:emerald_hammer"}]; Empty ingredient not allowed here; Not a json array: {"item":"warhammersmod:emerald_hammer"}; Input does not contain a key [fabric:type]: MapLike[{"item":"warhammersmod:emerald_hammer"}]
+	at net.minecraft.class_156.method_47526(class_156.java:984) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:137) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:59) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:38) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:951) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:939) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:157) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-launch.jar:1.0.1]
+[17:23:05] [main/ERROR]: Parsing error loading recipe exlinecopperequipment:copper_hammer_smelt
+com.google.gson.JsonParseException: No key tag in MapLike[{"item":"warhammersmod:hammer_copper"}]; Empty ingredient not allowed here; Not a json array: {"item":"warhammersmod:hammer_copper"}; Input does not contain a key [fabric:type]: MapLike[{"item":"warhammersmod:hammer_copper"}]
+	at net.minecraft.class_156.method_47526(class_156.java:984) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:137) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:59) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:38) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:951) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:939) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:157) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-launch.jar:1.0.1]
+[17:23:05] [main/ERROR]: Parsing error loading recipe exlinecopperequipment:copper_bucket_recipe
+com.google.gson.JsonParseException: Crafting result must not be minecraft:air
+	at net.minecraft.class_156.method_47526(class_156.java:984) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:137) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:59) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:38) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:951) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:939) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:157) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-launch.jar:1.0.1]
+[17:23:05] [main/ERROR]: Parsing error loading recipe emeraldequipment:emerald_hammer_smelt
+com.google.gson.JsonParseException: No key tag in MapLike[{"item":"warhammersmod:emerald_hammer"}]; Empty ingredient not allowed here; Not a json array: {"item":"warhammersmod:emerald_hammer"}; Input does not contain a key [fabric:type]: MapLike[{"item":"warhammersmod:emerald_hammer"}]
+	at net.minecraft.class_156.method_47526(class_156.java:984) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:137) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:59) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:38) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:951) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:939) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:157) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-launch.jar:1.0.1]
+[17:23:05] [main/ERROR]: Parsing error loading recipe emeraldequipment:emerald_hammer_recipe
+com.google.gson.JsonParseException: Crafting result must not be minecraft:air
+	at net.minecraft.class_156.method_47526(class_156.java:984) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:137) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:59) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:38) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:951) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:939) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:157) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-launch.jar:1.0.1]
+[17:23:05] [main/ERROR]: Parsing error loading recipe emeraldequipment:emerald_pick_blast
+com.google.gson.JsonParseException: No key tag in MapLike[{"item":"emeraldequipment:emerald_pick"}]; Empty ingredient not allowed here; Not a json array: {"item":"emeraldequipment:emerald_pick"}; Input does not contain a key [fabric:type]: MapLike[{"item":"emeraldequipment:emerald_pick"}]
+	at net.minecraft.class_156.method_47526(class_156.java:984) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:137) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:59) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:38) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:951) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:939) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:157) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-launch.jar:1.0.1]
+[17:23:05] [main/ERROR]: Parsing error loading recipe exlinecopperequipment:copper_hammer_recipe
+com.google.gson.JsonParseException: Crafting result must not be minecraft:air
+	at net.minecraft.class_156.method_47526(class_156.java:984) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:137) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:59) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:38) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:951) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:939) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:157) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.2.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-launch.jar:1.0.1]
+[17:23:05] [main/INFO]: Loaded 8 recipes
+[17:23:05] [main/ERROR]: Parsing error loading custom advancement exlinecopperequipment:recipes/misc/copper_pickaxe: Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: minecraft:copper_pickaxe
+[17:23:05] [main/ERROR]: Parsing error loading custom advancement emeraldequipment:recipes/misc/emerald_pickaxe: Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: minecraft:emerald_pick
+[17:23:05] [main/INFO]: Loaded 2731 advancements
+[17:23:05] [Thread-5/INFO]: Loaded 58 translation keys
+[17:23:05] [main/INFO]: Reloaded configs for mousewheelie (server/smallest)
+[17:23:10] [main/INFO]: Initialized TerraBlender biomes for level stem minecraft:overworld
+[17:23:10] [main/INFO]: Initialized TerraBlender biomes for level stem minecraft:the_nether
+[17:23:10] [main/INFO]: Applied 896 biome modifications to 237 of 237 new biomes in 50.48 ms
+[17:23:10] [Server thread/INFO]: Starting minecraft server version 1.20.2
+[17:23:10] [Server thread/INFO]: Loading properties
+[17:23:10] [Server thread/INFO]: Default game type: SURVIVAL
+[17:23:10] [Server thread/INFO]: Generating keypair
+[17:23:10] [Server thread/INFO]: Starting Minecraft server on *:25565
+[17:23:11] [Server thread/INFO]: Using epoll channel type
+[17:23:11] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[17:23:11] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[17:23:11] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[17:23:11] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[17:23:11] [Server thread/INFO]: Preparing level "world"
+[17:23:24] [Server thread/INFO]: Loading dimension "minecraft:the_nether" with biome source: "minecraft:multi_noise".
+[17:23:24] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[17:23:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:31] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:32] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:32] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:32] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:32] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:32] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:32] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:32] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:32] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:33] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:33] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[17:23:34] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[17:23:35] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[17:23:35] [Worker-Main-1/INFO]: Preparing spawn area: 2%
+[17:23:35] [Server thread/INFO]: Time elapsed: 11713 ms
+[17:23:35] [Server thread/INFO]: Done (24.608s)! For help, type "help"
+[17:23:35] [Server thread/INFO]: Start loading plugin from Global XP
+[17:23:35] [Server thread/INFO]: Start loading plugin from Jade
+[17:23:36] [Server thread/INFO]: Start loading plugin from Jade
+[17:23:36] [Server thread/INFO]: Start loading plugin from Jade
+[17:23:36] [Server thread/INFO]: Start loading plugin from Polymer (Core)
+[17:23:36] [Server thread/INFO]: Reloaded configs for mousewheelie (server/world)
